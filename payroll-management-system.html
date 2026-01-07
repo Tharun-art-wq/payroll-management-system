@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Payroll Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Payroll Management System</h2>
+
+    <input type="text" id="name" placeholder="Employee Name">
+    <input type="number" id="basic" placeholder="Basic Salary">
+    <input type="number" id="hra" placeholder="HRA">
+    <input type="number" id="da" placeholder="DA">
+    <input type="number" id="tax" placeholder="Tax Deduction">
+
+    <button onclick="calculateSalary()">Calculate Salary</button>
+
+    <div class="output">
+        <p id="gross"></p>
+        <p id="net"></p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
